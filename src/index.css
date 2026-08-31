@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Chakra Petch', monospace, sans-serif;
+  }
+}
+
+.font-pixel {
+  font-family: 'Press Start 2P', monospace, sans-serif;
+}
+
+.font-vt {
+  font-family: 'VT323', monospace, sans-serif;
+}
+
+/* Retro CRT Scanlines & Grid Effects */
+.retro-scanlines {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.03),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.03)
+  );
+  background-size: 100% 4px, 6px 100%;
+}
+
+.retro-glow-orange {
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.35), inset 0 0 15px rgba(249, 115, 22, 0.15);
+}
+
+.retro-border {
+  border: 3px solid #ea580c;
+  box-shadow: 0 0 0 1px #7c2d12, inset 0 0 0 1px #7c2d12;
+}
+
+@keyframes damageShake {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-6px, 4px); }
+  40% { transform: translate(6px, -4px); }
+  60% { transform: translate(-4px, -2px); }
+  80% { transform: translate(4px, 2px); }
+  100% { transform: translate(0, 0); }
+}
+
+.shake-screen {
+  animation: damageShake 0.3s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes flashRed {
+  0%, 100% { background-color: transparent; }
+  50% { background-color: rgba(239, 68, 68, 0.3); }
+}
+
+.damage-flash {
+  animation: flashRed 0.25s ease-in-out 2;
+}
+
+/* Prevent double-tap zoom and smooth touch */
+button {
+  touch-action: manipulation;
+}
