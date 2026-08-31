@@ -1,0 +1,6 @@
+{
+  "name": "เอาชีวิตรอดใน มจพ.",
+  "description": "เกมเก็บเกรดเอาชีวิตรอดใน มจพ. (KMUTNB Grade Catcher Game) สไตล์เรโทรสีส้ม มจพ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
